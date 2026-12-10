@@ -2,7 +2,7 @@
 
 Copied on 13.11.2026 from `C:\Users\nurym\Desktop\Prototype\template` (Prototype repo, last change to the folder 10.08.2026). The originals stay in the Prototype folder.
 
-These are the **IEEE DG 2026** files used for the first paper (Paper 15). The 2027 versions are not published yet. Before submitting, check on https://sc.astanait.edu.kz whether the requirements or the template changed.
+These are the **IEEE DG 2026** files used for the first paper (Paper 15). Checked 10.12.2026: the 2027 requirements file on the site (`wp-content/uploads/2026/11/IEEE-DG-2027-paper-requirements.doc`) has the same text as the 2026 one (no blind-review or anonymisation rule; it asks for a camera-ready paper of 4–6 pages at submission). The 2027 site adds: deadline 17.12.2026, at least 10 references, at most 20% self-citation, at least 30% Scopus/WoS, at most 3 authors.
 
 | File | Purpose |
 |---|---|
